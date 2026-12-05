@@ -4,7 +4,7 @@ A minimal React Native "Hello, world" app built with [Expo](https://expo.dev) an
 
 ## Requirements
 
-- [Node.js](https://nodejs.org) 20 or newer
+- [Node.js](https://nodejs.org) 22.13 or newer (24 LTS recommended). Check with `node -v`
 - The **Expo Go** app on your phone ([iOS](https://apps.apple.com/app/expo-go/id982107779) / [Android](https://play.google.com/store/apps/details?id=host.exp.exponent)), or a simulator or emulator, listed below
 
 ## Run it
